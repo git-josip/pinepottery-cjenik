@@ -9,8 +9,8 @@
   <objava>
     <prodajno_mjesto>ZA_SVA_PRODAJNA_MJESTA</prodajno_mjesto>
     <vrsta_cjenika>ROBA</vrsta_cjenika>
-    <broj_pohrane>71</broj_pohrane>
-    <datum_vrijeme>2026-12-04T04:01:05.473Z</datum_vrijeme>
+    <broj_pohrane>72</broj_pohrane>
+    <datum_vrijeme>2026-12-05T04:01:07.934Z</datum_vrijeme>
   </objava>
   <roba>
     <naziv_robe>Beach espresso cup</naziv_robe>
@@ -143,6 +143,32 @@
     <bazna_cijena>45,00</bazna_cijena>
   </roba>
   <roba>
+    <naziv_robe>Deep Blue vase – large</naziv_robe>
+    <sifra_robe>DBVL</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>123,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>123,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>123,00</bazna_cijena>
+  </roba>
+  <roba>
+    <naziv_robe>Gomila jar</naziv_robe>
+    <sifra_robe>JGO</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>82,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>82,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>82,00</bazna_cijena>
+  </roba>
+  <roba>
     <naziv_robe>Green Pine olive oil bottle</naziv_robe>
     <sifra_robe>POB2</sifra_robe>
     <marka_robe>Pine Pottery</marka_robe>
@@ -167,6 +193,19 @@
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>75,00</bazna_cijena>
+  </roba>
+  <roba>
+    <naziv_robe>Latte Christmas cup</naziv_robe>
+    <sifra_robe>LCHC</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>35,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Latte Coral cup</naziv_robe>
@@ -195,17 +234,17 @@
     <bazna_cijena>33,00</bazna_cijena>
   </roba>
   <roba>
-    <naziv_robe>Latte Waves cup</naziv_robe>
-    <sifra_robe>LWC1</sifra_robe>
+    <naziv_robe>Latte Waves cup without handle</naziv_robe>
+    <sifra_robe>LWC2</sifra_robe>
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <maloprodajna_cijena>34,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>34,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
-    <bazna_cijena>35,00</bazna_cijena>
+    <bazna_cijena>34,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Lavender olive oil bottle</naziv_robe>
@@ -390,6 +429,19 @@
     <bazna_cijena>45,00</bazna_cijena>
   </roba>
   <roba>
+    <naziv_robe>Sea jar</naziv_robe>
+    <sifra_robe>JSE</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>63,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>63,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>63,00</bazna_cijena>
+  </roba>
+  <roba>
     <naziv_robe>Sea plate</naziv_robe>
     <sifra_robe>SP</sifra_robe>
     <marka_robe>Pine Pottery</marka_robe>
@@ -401,19 +453,6 @@
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>29,00</bazna_cijena>
-  </roba>
-  <roba>
-    <naziv_robe>Suhozid jar</naziv_robe>
-    <sifra_robe>JS</sifra_robe>
-    <marka_robe>Pine Pottery</marka_robe>
-    <neto_kolicina></neto_kolicina>
-    <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>75,00</maloprodajna_cijena>
-    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>75,00</cijena_za_jedinicu_mjere>
-    <barkod></barkod>
-    <ean_barkod></ean_barkod>
-    <bazna_cijena>75,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Waves espresso cup</naziv_robe>
