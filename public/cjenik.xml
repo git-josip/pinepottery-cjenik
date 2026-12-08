@@ -9,8 +9,8 @@
   <objava>
     <prodajno_mjesto>ZA_SVA_PRODAJNA_MJESTA</prodajno_mjesto>
     <vrsta_cjenika>ROBA</vrsta_cjenika>
-    <broj_pohrane>74</broj_pohrane>
-    <datum_vrijeme>2026-12-07T04:01:11.572Z</datum_vrijeme>
+    <broj_pohrane>75</broj_pohrane>
+    <datum_vrijeme>2026-12-08T04:01:11.482Z</datum_vrijeme>
   </objava>
   <roba>
     <naziv_robe>Beach espresso cup</naziv_robe>
@@ -219,6 +219,19 @@
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>35,00</bazna_cijena>
+  </roba>
+  <roba>
+    <naziv_robe>Latte Coral cup without handle</naziv_robe>
+    <sifra_robe>LCC2</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>34,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>34,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>34,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Latte Sea cup</naziv_robe>
