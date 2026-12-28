@@ -9,8 +9,8 @@
   <objava>
     <prodajno_mjesto>ZA_SVA_PRODAJNA_MJESTA</prodajno_mjesto>
     <vrsta_cjenika>ROBA</vrsta_cjenika>
-    <broj_pohrane>64</broj_pohrane>
-    <datum_vrijeme>2026-11-27T04:01:09.412Z</datum_vrijeme>
+    <broj_pohrane>95</broj_pohrane>
+    <datum_vrijeme>2026-12-28T04:01:18.825Z</datum_vrijeme>
   </objava>
   <roba>
     <naziv_robe>Beach espresso cup</naziv_robe>
@@ -18,9 +18,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>21,00</maloprodajna_cijena>
+    <maloprodajna_cijena>24,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>21,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>24,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>21,00</bazna_cijena>
@@ -44,9 +44,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>80,00</maloprodajna_cijena>
+    <maloprodajna_cijena>96,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>80,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>96,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>80,00</bazna_cijena>
@@ -57,9 +57,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>45,00</maloprodajna_cijena>
+    <maloprodajna_cijena>46,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>45,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>46,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>45,00</bazna_cijena>
@@ -70,9 +70,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>29,00</maloprodajna_cijena>
+    <maloprodajna_cijena>34,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>29,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>34,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>29,00</bazna_cijena>
@@ -83,9 +83,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>28,00</maloprodajna_cijena>
+    <maloprodajna_cijena>32,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>28,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>32,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>28,00</bazna_cijena>
@@ -109,9 +109,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>70,00</maloprodajna_cijena>
+    <maloprodajna_cijena>88,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>70,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>88,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>70,00</bazna_cijena>
@@ -122,9 +122,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>45,00</maloprodajna_cijena>
+    <maloprodajna_cijena>46,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>45,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>46,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>45,00</bazna_cijena>
@@ -135,12 +135,38 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>45,00</maloprodajna_cijena>
+    <maloprodajna_cijena>54,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>45,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>54,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>45,00</bazna_cijena>
+  </roba>
+  <roba>
+    <naziv_robe>Deep Blue vase – large</naziv_robe>
+    <sifra_robe>DBVL</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>123,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>123,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>123,00</bazna_cijena>
+  </roba>
+  <roba>
+    <naziv_robe>Gomila jar</naziv_robe>
+    <sifra_robe>JGO</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>82,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>82,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>82,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Green Pine olive oil bottle</naziv_robe>
@@ -148,9 +174,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>70,00</maloprodajna_cijena>
+    <maloprodajna_cijena>88,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>70,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>88,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>70,00</bazna_cijena>
@@ -161,9 +187,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>75,00</maloprodajna_cijena>
+    <maloprodajna_cijena>82,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>75,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>82,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>75,00</bazna_cijena>
@@ -174,12 +200,25 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <maloprodajna_cijena>38,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>38,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>35,00</bazna_cijena>
+  </roba>
+  <roba>
+    <naziv_robe>Latte Coral cup without handle</naziv_robe>
+    <sifra_robe>LCC2</sifra_robe>
+    <marka_robe>Pine Pottery</marka_robe>
+    <neto_kolicina></neto_kolicina>
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>36,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <cijena_za_jedinicu_mjere>36,00</cijena_za_jedinicu_mjere>
+    <barkod></barkod>
+    <ean_barkod></ean_barkod>
+    <bazna_cijena>34,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Latte Sea cup</naziv_robe>
@@ -187,25 +226,25 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>33,00</maloprodajna_cijena>
+    <maloprodajna_cijena>36,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>33,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>36,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>33,00</bazna_cijena>
   </roba>
   <roba>
-    <naziv_robe>Latte Waves cup</naziv_robe>
-    <sifra_robe>LWC1</sifra_robe>
+    <naziv_robe>Latte Waves cup without handle</naziv_robe>
+    <sifra_robe>LWC2</sifra_robe>
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <maloprodajna_cijena>36,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>36,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
-    <bazna_cijena>35,00</bazna_cijena>
+    <bazna_cijena>34,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Lavender olive oil bottle</naziv_robe>
@@ -213,9 +252,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>80,00</maloprodajna_cijena>
+    <maloprodajna_cijena>96,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>80,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>96,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>80,00</bazna_cijena>
@@ -226,9 +265,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>70,00</maloprodajna_cijena>
+    <maloprodajna_cijena>88,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>70,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>88,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>70,00</bazna_cijena>
@@ -239,9 +278,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>28,00</maloprodajna_cijena>
+    <maloprodajna_cijena>32,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>28,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>32,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>28,00</bazna_cijena>
@@ -252,9 +291,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>70,00</maloprodajna_cijena>
+    <maloprodajna_cijena>88,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>70,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>88,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>70,00</bazna_cijena>
@@ -317,9 +356,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>28,00</maloprodajna_cijena>
+    <maloprodajna_cijena>32,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>28,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>32,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>28,00</bazna_cijena>
@@ -343,9 +382,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>70,00</maloprodajna_cijena>
+    <maloprodajna_cijena>88,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>70,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>88,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>70,00</bazna_cijena>
@@ -356,9 +395,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <maloprodajna_cijena>36,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>36,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>35,00</bazna_cijena>
@@ -369,25 +408,25 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <maloprodajna_cijena>37,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>37,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>35,00</bazna_cijena>
   </roba>
   <roba>
-    <naziv_robe>Sea cake stand</naziv_robe>
-    <sifra_robe>SCS</sifra_robe>
+    <naziv_robe>Sea jar</naziv_robe>
+    <sifra_robe>JSE</sifra_robe>
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>45,00</maloprodajna_cijena>
+    <maloprodajna_cijena>63,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>45,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>63,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
-    <bazna_cijena>45,00</bazna_cijena>
+    <bazna_cijena>63,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Sea plate</naziv_robe>
@@ -395,25 +434,12 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>29,00</maloprodajna_cijena>
+    <maloprodajna_cijena>32,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>29,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>32,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>29,00</bazna_cijena>
-  </roba>
-  <roba>
-    <naziv_robe>Suhozid jar</naziv_robe>
-    <sifra_robe>JS</sifra_robe>
-    <marka_robe>Pine Pottery</marka_robe>
-    <neto_kolicina></neto_kolicina>
-    <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>75,00</maloprodajna_cijena>
-    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>75,00</cijena_za_jedinicu_mjere>
-    <barkod></barkod>
-    <ean_barkod></ean_barkod>
-    <bazna_cijena>75,00</bazna_cijena>
   </roba>
   <roba>
     <naziv_robe>Waves espresso cup</naziv_robe>
@@ -421,9 +447,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>28,00</maloprodajna_cijena>
+    <maloprodajna_cijena>32,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>28,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>32,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>28,00</bazna_cijena>
@@ -434,9 +460,9 @@
     <marka_robe>Pine Pottery</marka_robe>
     <neto_kolicina></neto_kolicina>
     <jedinica_mjere>kom</jedinica_mjere>
-    <maloprodajna_cijena>70,00</maloprodajna_cijena>
+    <maloprodajna_cijena>88,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <cijena_za_jedinicu_mjere>70,00</cijena_za_jedinicu_mjere>
+    <cijena_za_jedinicu_mjere>88,00</cijena_za_jedinicu_mjere>
     <barkod></barkod>
     <ean_barkod></ean_barkod>
     <bazna_cijena>70,00</bazna_cijena>
